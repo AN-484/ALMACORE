@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/almacore_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header_dashboard"
+            android:elevation="6dp"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="AlmaCore"
+                android:textColor="@color/white"
+                android:textSize="30sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtBienvenida"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Bienvenido"
+                android:textColor="#E6F7F8"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/txtDni"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:text="DNI:"
+                android:textColor="#DFF9FB"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="26dp"
+            android:text="Módulos disponibles"
+            android:textColor="@color/almacore_text"
+            android:textSize="21sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:text="Seleccione una funcionalidad del sistema"
+            android:textColor="@color/almacore_text_soft"
+            android:textSize="14sp" />
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:columnCount="2"
+            android:useDefaultMargins="true">
+
+            <Button
+                android:id="@+id/btnMsds"
+                style="@style/Widget.AlmaCore.ModuleButton"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:backgroundTint="@color/module_msds"
+                android:text="📄\nMSDS\nHojas de seguridad" />
+
+            <Button
+                android:id="@+id/btnCilindros"
+                style="@style/Widget.AlmaCore.ModuleButton"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:backgroundTint="@color/module_cilindros"
+                android:text="🧯\nSCCO\nCilindros" />
+
+            <Button
+                android:id="@+id/btnEpps"
+                style="@style/Widget.AlmaCore.ModuleButton"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:backgroundTint="@color/module_epps"
+                android:text="🦺\nEPPS\nSolicitudes" />
+
+            <Button
+                android:id="@+id/btnGuias"
+                style="@style/Widget.AlmaCore.ModuleButton"
+                android:layout_width="0dp"
+                android:layout_columnWeight="1"
+                android:backgroundTint="@color/module_guias"
+                android:text="📦\nGuías\nFacturas" />
+
+        </GridLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:background="@drawable/bg_module_placeholder"
+            android:orientation="vertical"
+            android:padding="18dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Próximamente"
+                android:textColor="@color/almacore_text"
+                android:textSize="17sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Inventario, reportes generales y gestión avanzada de usuarios."
+                android:textColor="@color/almacore_text_soft"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnSalir"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="28dp"
+            android:backgroundTint="@color/error"
+            android:text="Cerrar sesión"
+            android:textAllCaps="false"
+            android:textColor="@color/white"
+            android:textStyle="bold" />
+
+    </LinearLayout>
+
+</ScrollView>

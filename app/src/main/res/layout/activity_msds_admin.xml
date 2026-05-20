@@ -1,0 +1,310 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/almacore_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_header_msds"
+            android:orientation="vertical"
+            android:padding="22dp">
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Funciones MSDS"
+                android:textColor="@color/white"
+                android:textSize="26sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:text="Agregar, actualizar o eliminar hojas de seguridad"
+                android:textColor="#DFF9FB"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/btnTabAgregar"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/module_msds"
+                android:text="Agregar"
+                android:textAllCaps="false"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/btnTabActualizar"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/almacore_text_soft"
+                android:text="Actualizar"
+                android:textAllCaps="false"
+                android:textColor="@color/white" />
+
+            <Button
+                android:id="@+id/btnTabEliminar"
+                android:layout_width="0dp"
+                android:layout_height="48dp"
+                android:layout_marginStart="8dp"
+                android:layout_weight="1"
+                android:backgroundTint="@color/error"
+                android:text="Eliminar"
+                android:textAllCaps="false"
+                android:textColor="@color/white" />
+
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/contenedorAdminMsds"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="18dp"
+            android:background="@drawable/bg_login_card"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView
+                android:id="@+id/txtTituloAccionMsds"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Agregar MSDS"
+                android:textColor="@color/almacore_text"
+                android:textSize="20sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/lblSap"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="SAP"
+                android:textColor="@color/almacore_text"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/edtSapAdmin"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_input"
+                android:hint="Código SAP de 10 dígitos"
+                android:inputType="number"
+                android:maxLength="10"
+                android:paddingHorizontal="16dp"
+                android:textColor="@color/almacore_text"
+                android:textColorHint="@color/almacore_text_soft"/>
+
+            <Button
+                android:id="@+id/btnBuscarActualizar"
+                android:layout_width="match_parent"
+                android:layout_height="50dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="@color/module_msds"
+                android:text="Buscar SAP"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/lblNombre"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Nombre visible"
+                android:textColor="@color/almacore_text"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/edtNombreMsds"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_input"
+                android:hint="Nombre visible"
+                android:inputType="textCapCharacters"
+                android:paddingHorizontal="16dp"
+                android:textColor="@color/almacore_text"
+                android:textColorHint="@color/almacore_text_soft"/>
+
+            <TextView
+                android:id="@+id/lblDescripcion"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Descripción"
+                android:textColor="@color/almacore_text"
+                android:textStyle="bold" />
+
+            <EditText
+                android:id="@+id/edtDescripcionMsds"
+                android:layout_width="match_parent"
+                android:layout_height="90dp"
+                android:layout_marginTop="6dp"
+                android:background="@drawable/bg_input"
+                android:gravity="top"
+                android:hint="Descripción opcional"
+                android:inputType="textMultiLine|textCapCharacters"
+                android:padding="16dp"
+                android:textColor="@color/almacore_text"
+                android:textColorHint="@color/almacore_text_soft"/>
+
+            <TextView
+                android:id="@+id/lblModoArchivo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:text="Modo de archivo"
+                android:textColor="@color/almacore_text"
+                android:textStyle="bold" />
+
+            <RadioGroup
+                android:id="@+id/radioModoArchivo"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:orientation="vertical">
+
+                <RadioButton
+                    android:id="@+id/radioNuevoPdf"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Nuevo PDF"
+                    android:textColor="@color/almacore_text"
+                    android:buttonTint="@color/module_msds" />
+
+                <RadioButton
+                    android:id="@+id/radioReferenciaPdf"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Usar PDF de otro SAP"
+                    android:textColor="@color/almacore_text"
+                    android:buttonTint="@color/module_msds" />
+
+                <RadioButton
+                    android:id="@+id/radioMantenerPdf"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="Mantener PDF actual"
+                    android:visibility="gone"
+                    android:textColor="@color/almacore_text"
+                    android:buttonTint="@color/module_msds" />
+
+            </RadioGroup>
+
+            <EditText
+                android:id="@+id/edtSapReferencia"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="8dp"
+                android:background="@drawable/bg_input"
+                android:hint="SAP de referencia"
+                android:inputType="number"
+                android:maxLength="10"
+                android:paddingHorizontal="16dp"
+                android:visibility="gone"
+                android:textColor="@color/almacore_text"
+                android:textColorHint="@color/almacore_text_soft"/>
+
+            <Button
+                android:id="@+id/btnSeleccionarPdf"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="@color/almacore_primary_dark"
+                android:text="Seleccionar PDF"
+                android:textAllCaps="false"
+                android:textColor="@color/white" />
+
+            <TextView
+                android:id="@+id/txtArchivoSeleccionado"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Ningún PDF seleccionado"
+                android:textColor="@color/almacore_text_soft"
+                android:textSize="13sp" />
+
+            <TextView
+                android:id="@+id/txtInfoPdfActual"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:textColor="@color/almacore_text_soft"
+                android:textSize="13sp"
+                android:visibility="gone" />
+
+            <ProgressBar
+                android:id="@+id/progressAdminMsds"
+                android:layout_width="36dp"
+                android:layout_height="36dp"
+                android:layout_gravity="center"
+                android:layout_marginTop="18dp"
+                android:visibility="gone" />
+
+            <TextView
+                android:id="@+id/txtMensajeAdminMsds"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:textAlignment="center"
+                android:textColor="@color/error"
+                android:visibility="gone" />
+
+            <Button
+                android:id="@+id/btnAccionAdminMsds"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="18dp"
+                android:backgroundTint="@color/module_msds"
+                android:text="Guardar"
+                android:textAllCaps="false"
+                android:textColor="@color/white"
+                android:textStyle="bold" />
+
+            <Button
+                android:id="@+id/btnLimpiarAdminMsds"
+                android:layout_width="match_parent"
+                android:layout_height="52dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="@color/almacore_text_soft"
+                android:text="Limpiar"
+                android:textAllCaps="false"
+                android:textColor="@color/white" />
+
+        </LinearLayout>
+
+        <Button
+            android:id="@+id/btnVolverAdminMsds"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:layout_marginTop="24dp"
+            android:backgroundTint="@color/almacore_text_soft"
+            android:text="Volver"
+            android:textAllCaps="false"
+            android:textColor="@color/white" />
+
+    </LinearLayout>
+
+</ScrollView>

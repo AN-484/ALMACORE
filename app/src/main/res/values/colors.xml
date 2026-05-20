@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- AlmaCore Brand -->
+    <color name="almacore_primary">#007C89</color>
+    <color name="almacore_primary_dark">#005E68</color>
+    <color name="almacore_primary_light">#00A6B2</color>
+    <color name="almacore_surface_soft">#E6F7F8</color>
+
+    <!-- Base UI -->
+    <color name="almacore_background">#F4F7FA</color>
+    <color name="almacore_card">#FFFFFF</color>
+    <color name="almacore_text">#1F2933</color>
+    <color name="almacore_text_soft">#64748B</color>
+
+    <!-- Module accents -->
+    <color name="module_msds">#007C89</color>
+    <color name="module_cilindros">#123A5A</color>
+    <color name="module_epps">#168A5B</color>
+    <color name="module_guias">#355C7D</color>
+    <color name="module_admin">#8A6D1D</color>
+
+    <!-- Status -->
+    <color name="success">#168A5B</color>
+    <color name="warning">#D99A00</color>
+    <color name="error">#D64545</color>
+
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

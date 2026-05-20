@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Theme.AlmaCore" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/almacore_primary</item>
+        <item name="colorPrimaryVariant">@color/almacore_primary_dark</item>
+        <item name="colorOnPrimary">@color/white</item>
+
+        <item name="colorSecondary">@color/almacore_primary_light</item>
+        <item name="colorOnSecondary">@color/white</item>
+
+        <item name="android:windowBackground">@color/almacore_background</item>
+        <item name="android:fontFamily">sans</item>
+
+        <item name="android:navigationBarColor">@color/almacore_background</item>
+        <item name="android:statusBarColor">@color/almacore_primary_dark</item>
+
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+</resources>
